@@ -72,3 +72,9 @@ tzdata             2025.2
 ultralytics        8.3.155
 ultralytics-thop   2.0.14
 urllib3            2.4.0
+
+CUDA version : nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Jan_15_19:38:46_Pacific_Standard_Time_2025
+Cuda compilation tools, release 12.8, V12.8.61
+Build cuda_12.8.r12.8/compiler.35404655_0
